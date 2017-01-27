@@ -5,11 +5,11 @@ The iOS source code is organized into a number of folder groupings. These groups
 
 These code groups are:
 
-* [ioc](ioc-classes): The core inversion of control (IoC) container classes and protocols. 
-* [app](app-classes): App container specific classes.
-* [ui](ui-classes): Core UI components.
-* [uri](uri-classes): Internal URI system code.
-* [util](util-classes): Utility classes.
+* [ioc](IoC-classes): The core inversion of control (IoC) container classes and protocols. 
+* [app](App-classes): App container specific classes.
+* [ui](UI-classes): Core UI components.
+* [uri](URI-classes): Internal URI system code.
+* [util](Util-classes): Utility classes.
 
 # CocoaPods
 The iOS SDK is distributed as a CocoaPod.
