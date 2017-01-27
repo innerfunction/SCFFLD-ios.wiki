@@ -15,7 +15,7 @@ A protocol which allows component objects to be notified of key points in the co
 # IFIOCConfigurationInitable
 A protocol which allows a component object to be instantiated with its own configuration; the object then takes responsibility for its own configuration.
 
-* IFIOCContainerAware
+# IFIOCContainerAware
 A protocol which allows a component object to receive a reference to its container.
 
 # IFIOCObjectAware
