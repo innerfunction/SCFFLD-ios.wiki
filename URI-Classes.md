@@ -1,4 +1,4 @@
-This page describes the contents of the _uri_ code group.
+This page describes the contents of the _uri_ code group. The code in this group provides the core implementation of SCFFLD's internal URI system.
 
 # IFURIHandling
 A number of protocols central to the internal URI system. These are:
