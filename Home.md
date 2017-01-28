@@ -11,5 +11,10 @@ These code groups are:
 * [uri](URI-classes): Internal URI system code.
 * [util](Util-classes): Utility classes.
 
+# Operation
+The following pages give details of different aspects of the code operation:
+
+* [Object instantiation and configuration](Object-instantiation-and-configuration)
+
 # CocoaPods
 The iOS SDK is distributed as a CocoaPod.
