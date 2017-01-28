@@ -15,6 +15,7 @@ These code groups are:
 The following pages give details of different aspects of the code operation:
 
 * [Object instantiation and configuration](Object-instantiation-and-configuration)
+* [URI schemes](URI-schemes)
 
 # CocoaPods
 The iOS SDK is distributed as a CocoaPod.
