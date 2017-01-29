@@ -9,7 +9,7 @@ Objects may be notified of the configuration lifecycle by implementing the _IFIO
 * `afterIOCConfiguration:`: Called immediately after dependency injection has been completed on an object.
 
 # Container references
-Objects requiring a reference to their container may implement the _IFIOCContainerAware_ protocol. This declares a single property, _ iocContainer_, which will be set with a reference to the container.
+Objects requiring a reference to their container may implement the _IFIOCContainerAware_ protocol. This declares a single property, _iocContainer_, which will be set with a reference to the container.
 
 # Configuration proxies
 One of SCFFLD's aims is to allow object configurations to be shared across platforms. This requires object implementations across platforms to share a common configuration interface, which can be achieved easily when classes are developed with SCFFLD usage in mind, but becomes a problem if pre-existing classes need to be configured. (For example, it can be useful to describe standard UI widgets such as text labels and inputs through a configuration; both iOS and Android provide broadly equivalent implementations of these widgets, but with quite different APIs).
