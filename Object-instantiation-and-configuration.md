@@ -34,7 +34,7 @@ The container will perform type inference for configurations that don't declare 
 # JSON data
 SCFFLD uses this term to refer to data that is read from a JSON configuration but is used as data, and not to build and configure an object. So for example, a list object configuration may contain a _data_ property containing the list data which should be injected into the list object as it is read from the configuration, rather than having the container attempt to instantiate objects from the data and inject that into the list. To cover this kind of case, SCFFLD provides a couple of special collection types; these are:
 
-* _IFJSONObject_: A subclass of _NSDictionary_.
-* _IFJSONArray_: A subclass of _NSArray_.
+* _IFJSONObject_: A sub-class of _NSDictionary_.
+* _IFJSONArray_: A sub-class of _NSArray_.
 
-These types are used as marker classes only, and otherwise don't modify the behaviour of their parent classes. When the container encounters a property with one of these types then it knows to inject the configuration data unchanged.
+These types are used as marker classes only, and don't otherwise modify the behaviour of their parent classes. When the container encounters a property with one of these types then it knows to inject the configuration data unchanged.
