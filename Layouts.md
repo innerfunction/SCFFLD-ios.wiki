@@ -15,9 +15,25 @@ First, a view controller class needs to be defined for the layout. This class sh
 @end
 ```
 
-(Note that both view component properties are marked with the _IBOutlet_ keyword).
+Note that both view component properties are marked with the _IBOutlet_ keyword.  The `IFViewController` class provides functionality allowing it to replace sub-views loading from a XIB file with matched _IBOutlet_ properties of the class. For this to work, the view controller needs to be told the names of the layout view components. This can be done by overriding the view property setter methods, as shown in the following code:
 
-The `IFViewController` class provides functionality allowing it to replace sub-views loading from a XIB file with matched _IBOutlet_ properties of the class.
+```objective-c
+#import "BannerLayoutViewController.h"
+
+@implementation BannerLayoutViewController
+
+- (void)setBannerView:(id)bannerView {
+    _bannerView = bannerView;
+    [self addViewComponent:bannerView forName:@"bannerView"];
+}
+
+- (void)setMainView:(id)mainView {
+    _mainView = mainView;
+    [self addViewComponent:mainView forName:@"mainView"];
+}
+
+@end
+```
 
 # XIB Layout
 Next, the layout is defined using a XIB file. A file named _BannerLayout.xib_ is created and placeholder views are added for each sub-view component. Any view type can be used for the placeholders but an empty _UIView_ is sufficient. Each view should be positioned in the parent layout view using the interface builder. (If using empty UIViews as the placeholders then it can be useful to give each view a different background colour, to aid identifying views in the builder).
