@@ -1,0 +1,1 @@
+TODO: First need to consider whether to refactor the IFIOCTypeInspectable protocol to a static/class property which publishes name to member type mappings for each collection property.
