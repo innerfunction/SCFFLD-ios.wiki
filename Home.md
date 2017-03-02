@@ -15,6 +15,7 @@ These code groups are:
 The following pages give details of different aspects of the code operation:
 
 * [Object instantiation and configuration](Object-instantiation-and-configuration)
+* [Collection member types](Collection-member-types)
 * [URI schemes](URI-schemes)
 * [Layouts](Layouts)
 
