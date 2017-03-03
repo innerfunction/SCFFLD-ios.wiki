@@ -23,16 +23,16 @@ Installing ZipArchive (1.4.0)
 Generating Pods project
 Integrating client project
 
-[!] Please close any current Xcode sessions and use `SCFFLDTest.xcworkspace` for this project from now on.
+[!] Please close any current Xcode sessions and use `MyApp.xcworkspace` for this project from now on.
 Sending stats
 Pod installation complete! There is 1 dependency from the Podfile and 2 total
 pods installed.
 ```
 
 ## 3. Create a root view configuration
-From the project's root directory in a terminal, run the command `mkdir -p SCFFLD/patterns`. This will create a folder named _SCFFLD_ and, within that, another folder named _patterns_.
+From the same location in the terminal, cd into the main project folder (i.e. the folder with the same name as the app) and run the command `mkdir -p SCFFLD/patterns`. This will create a folder named _SCFFLD_ and, within that, another folder named _patterns_.
 
-Open the project workspace file in Xcode (i.e. _project.xcworkspace_; this will have been created by _pod install_ in the previous step). In the project finder, right click and choose _Add files to..._ and then select the _SCFFLD_ folder in the file dialog that opens. (Make sure to select the _Make folder references_ radio button in the _Added folders_ section at the bottom of the dialog). This will add the _SCFFLD_ folder and its contents to the app project.
+Open the project workspace file in Xcode (e.g. _MyApp.xcworkspace_; this will have been created by _pod install_ in the previous step). In the project finder, right click and choose _Add files to..._ and then select the _SCFFLD_ folder in the file dialog that opens. (Make sure to select the _Make folder references_ radio button in the _Added folders_ section at the bottom of the dialog). This will add the _SCFFLD_ folder and its contents to the app project.
 
 Right click on the _patterns_ folder in the project finder and select _New file_. Name the new file _RootView.json_ and enter the following JSON into it:
 ```json
