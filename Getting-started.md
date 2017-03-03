@@ -6,7 +6,7 @@ Open XCode, select _Create a new project_, and then _Single View Application_. E
 ## 2. Install SCFFLD via CocoaPods
 Make sure that you have CocoaPods installed; see the [CocooPods guides](https://guides.cocoapods.org/using/getting-started.html) for full instructions.
 
-Create a file named _Podfile_ in the root directory of the newly created project and add the following:
+Create a file named _Podfile_ in the root folder of the newly created project (i.e. the folder containing the project's _xcodeproj_ file) and add the following:
 ```ruby
 pod 'SCFFLD'
 ```
@@ -14,7 +14,7 @@ pod 'SCFFLD'
 Save the file and open a terminal; change to the directory containing the Podfile and run `pod install`.
 
 ## 3. Create a root view configuration
-When XCode creates the app project file, it will also have created a folder to hold the app's class files, assets and other content (typically, if your app is named 'MyApp' then this folder will also be called 'MyApp'). In a terminal, change to that directory and then run the command `mkdir -p SCFFLD/patterns`. This will create a folder named _SCFFLD_ and, within that, another folder named _patterns_.
+From the project's root directory in a terminal, run the command `mkdir -p SCFFLD/patterns`. This will create a folder named _SCFFLD_ and, within that, another folder named _patterns_.
 
 Open the project workspace file in Xcode (i.e. _project.xcworkspace_; this will have been created by _pod install_ in the previous step). In the project finder, right click and choose _Add files to..._ and then select the _SCFFLD_ folder in the file dialog that opens. (Make sure to select the _Make folder references_ radio button in the _Added folders_ section at the bottom of the dialog). This will add the _SCFFLD_ folder and its contents to the app project.
 
