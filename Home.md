@@ -1,5 +1,8 @@
 This wiki describes some of the specifics of the iOS version of SCFFLD; a complete description of the framework is available on the SCFFLD homepage at [http://innerfunction.com/SCFFLD/](http://innerfunction.com/SCFFLD/).
 
+# Using
+See [getting started](Getting_started) for a quick introduction to using SCFFLD in a new XCode project.
+
 # Code structure
 The iOS source code is organized into a number of folder groupings. These groups loosely follow the package structure used in the Android version of the project, and aid code comparison across platforms.
 
