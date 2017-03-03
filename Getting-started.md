@@ -1,7 +1,7 @@
 This page gives brief instructions on how to use SCFFLD in a new XCode project.
 
 ## 1. Create the project
-Open XCode, select _Create a new project_, and then _Single View Application_. Enter a product name and other identifiers, then select a location for the project and _Create_.
+Open XCode, select _Create a new project_, and then _Single View Application_. Enter a product name and other identifiers, then select a location for the project and click _Create_.
 
 ## 2. Install SCFFLD via CocoaPods
 Make sure that you have CocoaPods installed; see the [CocooPods guides](https://guides.cocoapods.org/using/getting-started.html) for full instructions.
