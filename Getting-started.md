@@ -8,10 +8,26 @@ Make sure that you have CocoaPods installed; see the [CocooPods guides](https://
 
 Create a file named _Podfile_ in the root folder of the newly created project (i.e. the folder containing the project's _xcodeproj_ file) and add the following:
 ```ruby
-pod 'SCFFLD'
+target 'MyApp' do
+    pod 'SCFFLD'
+end
 ```
+(Note that the name of the target should be whatever name you gave your app in the first step).
 
-Save the file and open a terminal; change to the directory containing the Podfile and run `pod install`.
+Save the file and open a terminal; change to the directory containing the Podfile and run `pod install`. If everything is successful then you should see something like the following:
+```
+Analyzing dependencies
+Downloading dependencies
+Installing SCFFLD (0.9.4)
+Installing ZipArchive (1.4.0)
+Generating Pods project
+Integrating client project
+
+[!] Please close any current Xcode sessions and use `SCFFLDTest.xcworkspace` for this project from now on.
+Sending stats
+Pod installation complete! There is 1 dependency from the Podfile and 2 total
+pods installed.
+```
 
 ## 3. Create a root view configuration
 From the project's root directory in a terminal, run the command `mkdir -p SCFFLD/patterns`. This will create a folder named _SCFFLD_ and, within that, another folder named _patterns_.
