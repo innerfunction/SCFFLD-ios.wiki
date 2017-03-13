@@ -1,4 +1,4 @@
-This wiki describes some of the specifics of the iOS version of SCFFLD; a complete description of the framework is available on the SCFFLD homepage at [http://innerfunction.com/SCFFLD/](http://innerfunction.com/SCFFLD/).
+This wiki describes some of the specifics of the iOS version of SCFFLD; a complete description of the framework is available on the SCFFLD homepage at [https://innerfunction.com/SCFFLD/](http://innerfunction.com/SCFFLD/).
 
 # Using
 See [getting started](Getting-started) for a quick introduction to using SCFFLD in a new XCode project.
